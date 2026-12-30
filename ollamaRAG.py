@@ -40,6 +40,7 @@ EMBEDDING_MODEL = (
 # 2. LOAD EMBEDDING MODEL
 # ==========================================
 
+
 @st.cache_resource
 def get_embeddings():
 
